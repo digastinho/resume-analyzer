@@ -1,3 +1,5 @@
+import MarkdownText from "./MarkdownText.jsx";
+
 export default function AnalysisResultBox({
   result,
   title,
@@ -11,7 +13,7 @@ export default function AnalysisResultBox({
   return (
     <section>
       <h2>{result.analysisType}</h2>
-      <div style={{ whiteSpace: "pre-wrap" }}>{result.analysis}</div>
+      <MarkdownText>{result.analysis}</MarkdownText>
 
       <div>
         <label htmlFor="title">Title</label>

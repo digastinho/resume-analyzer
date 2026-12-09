@@ -6,6 +6,7 @@ import {
 } from "../services/historyService.js";
 import Loader from "../components/Loader.jsx";
 import ErrorMessage from "../components/ErrorMessage.jsx";
+import MarkdownText from "../components/MarkdownText.jsx";
 
 export default function HistoryDetailsPage() {
   const { id } = useParams();
@@ -104,7 +105,7 @@ export default function HistoryDetailsPage() {
       <div style={{ whiteSpace: "pre-wrap" }}>{item.resumeText}</div>
 
       <h2>Analysis</h2>
-      <div style={{ whiteSpace: "pre-wrap" }}>{item.analysis}</div>
+      <MarkdownText>{item.analysis}</MarkdownText>
     </section>
   );
 }
